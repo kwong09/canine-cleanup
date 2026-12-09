@@ -1,0 +1,62 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    min-height: 100vh;
+}
+
+#start-button {
+    background-color: blue;
+    height: 100px;
+    width: 200px;
+    text-align: center;
+    border-radius: 50px;
+}
+
+#start-button:hover {
+    cursor: pointer;
+}
+
+.cleanup-screen {
+    display: none;
+}
+
+
+#cleanup-dog {
+    position: relative;
+    height: 533px;
+    width: 400px;
+    background-image: url("assets/cleandog.png");
+    animation: dog-enter 1s ease-in-out;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+@keyframes dog-enter {
+    0% {
+        right: 100%;
+    }
+    100% {
+        right: 0%;
+    }
+}
+
+#firetruck {
+    position: absolute;
+    background-color: rgb(177, 45, 45);
+    width: 300px;
+    height: 100px;
+    right: 0px;
+    bottom: 30px;
+}
+
+#firetruck-hose {
+    position: absolute;
+    background-color: green;
+    height: 100px;
+    width: 30px;
+    right: 250px;
+    bottom: 100px;
+}
