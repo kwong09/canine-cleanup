@@ -4,6 +4,8 @@ body {
     align-items: center;
     margin: auto;
     min-height: 100vh;
+    min-width: 1000px;
+    background-color: lightgoldenrodyellow;
 }
 
 #start-button {
@@ -59,4 +61,20 @@ body {
     width: 30px;
     right: 250px;
     bottom: 100px;
+    transition: height 0.5s cubic-bezier(0, 0, 1, 1);
+    transition: rotate 0.5s cubic-bezier(0, 0, 1, 1);
+    cursor: grab;
+}
+
+#tree-brush {
+    position: absolute;
+    width: 100px;
+    height: 200px;
+    bottom: 30px;
+    left: 30px;
+    background-image: url("assets/tree.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: grab;
 }
